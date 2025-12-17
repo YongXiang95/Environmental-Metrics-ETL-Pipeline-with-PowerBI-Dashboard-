@@ -1,0 +1,6 @@
+id,latitude,longitude,subzone_code
+west,1.35735,103.7,JWSZ01
+east,1.35735,103.94,TMSZ02
+central,1.35735,103.82,BSSZ01
+south,1.29587,103.82,TNSZ02
+north,1.41803,103.82,MDSZ02
